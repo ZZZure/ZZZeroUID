@@ -23,6 +23,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "2",
+        "ElementType": "203",
+        "Camp": "狡兔屋",
+        "HitType": "斩击",
+        "Rarity": "A",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -192,11 +197,6 @@
                 }
             }
         },
-        "WeaponType": "2",
-        "ElementType": "203",
-        "Camp": "狡兔屋",
-        "HitType": "斩击",
-        "Rarity": "A",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -391,6 +391,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "1",
+        "ElementType": "200",
+        "Camp": "狡兔屋",
+        "HitType": "斩击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -560,11 +565,6 @@
                 }
             }
         },
-        "WeaponType": "1",
-        "ElementType": "200",
-        "Camp": "狡兔屋",
-        "HitType": "斩击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -759,6 +759,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "4",
+        "ElementType": "205",
+        "Camp": "狡兔屋",
+        "HitType": "打击",
+        "Rarity": "A",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -928,11 +933,6 @@
                 }
             }
         },
-        "WeaponType": "4",
-        "ElementType": "205",
-        "Camp": "狡兔屋",
-        "HitType": "打击",
-        "Rarity": "A",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -1127,6 +1127,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "1",
+        "ElementType": "201",
+        "Camp": "新艾利都防卫军",
+        "HitType": "斩击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -1296,11 +1301,6 @@
                 }
             }
         },
-        "WeaponType": "1",
-        "ElementType": "201",
-        "Camp": "新艾利都防卫军",
-        "HitType": "斩击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -1495,6 +1495,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 0,
+        "WeaponType": "6",
+        "ElementType": "202",
+        "Camp": "怪啖屋",
+        "HitType": "打击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -1664,11 +1669,6 @@
                 }
             }
         },
-        "WeaponType": "6",
-        "ElementType": "202",
-        "Camp": "怪啖屋",
-        "HitType": "打击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -1863,6 +1863,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "1",
+        "ElementType": "200",
+        "Camp": "维多利亚家政",
+        "HitType": "斩击",
+        "Rarity": "A",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -2032,11 +2037,6 @@
                 }
             }
         },
-        "WeaponType": "1",
-        "ElementType": "200",
-        "Camp": "维多利亚家政",
-        "HitType": "斩击",
-        "Rarity": "A",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -2231,6 +2231,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "5",
+        "ElementType": "200",
+        "Camp": "卡吕冬之子",
+        "HitType": "斩击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -2400,11 +2405,6 @@
                 }
             }
         },
-        "WeaponType": "5",
-        "ElementType": "200",
-        "Camp": "卡吕冬之子",
-        "HitType": "斩击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -2599,6 +2599,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "1",
+        "ElementType": "200",
+        "Camp": "狡兔屋",
+        "HitType": "穿透",
+        "Rarity": "A",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -2768,11 +2773,6 @@
                 }
             }
         },
-        "WeaponType": "1",
-        "ElementType": "200",
-        "Camp": "狡兔屋",
-        "HitType": "穿透",
-        "Rarity": "A",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -2967,6 +2967,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "3",
+        "ElementType": "202",
+        "Camp": "对空洞特别行动部第六课",
+        "HitType": "斩击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -3136,11 +3141,6 @@
                 }
             }
         },
-        "WeaponType": "3",
-        "ElementType": "202",
-        "Camp": "对空洞特别行动部第六课",
-        "HitType": "斩击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -3335,6 +3335,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "2",
+        "ElementType": "201",
+        "Camp": "白祇重工",
+        "HitType": "打击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -3504,11 +3509,6 @@
                 }
             }
         },
-        "WeaponType": "2",
-        "ElementType": "201",
-        "Camp": "白祇重工",
-        "HitType": "打击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -3703,6 +3703,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "1",
+        "ElementType": "203",
+        "Camp": "白祇重工",
+        "HitType": "穿透",
+        "Rarity": "A",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -3872,11 +3877,6 @@
                 }
             }
         },
-        "WeaponType": "1",
-        "ElementType": "203",
-        "Camp": "白祇重工",
-        "HitType": "穿透",
-        "Rarity": "A",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -4071,6 +4071,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "5",
+        "ElementType": "201",
+        "Camp": "白祇重工",
+        "HitType": "打击",
+        "Rarity": "A",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -4240,11 +4245,6 @@
                 }
             }
         },
-        "WeaponType": "5",
-        "ElementType": "201",
-        "Camp": "白祇重工",
-        "HitType": "打击",
-        "Rarity": "A",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -4439,6 +4439,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "4",
+        "ElementType": "202",
+        "Camp": "对空洞特别行动部第六课",
+        "HitType": "斩击",
+        "Rarity": "A",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -4608,11 +4613,6 @@
                 }
             }
         },
-        "WeaponType": "4",
-        "ElementType": "202",
-        "Camp": "对空洞特别行动部第六课",
-        "HitType": "斩击",
-        "Rarity": "A",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -4807,6 +4807,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "2",
+        "ElementType": "202",
+        "Camp": "维多利亚家政",
+        "HitType": "打击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -4976,11 +4981,6 @@
                 }
             }
         },
-        "WeaponType": "2",
-        "ElementType": "202",
-        "Camp": "维多利亚家政",
-        "HitType": "打击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -5175,6 +5175,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "4",
+        "ElementType": "201",
+        "Camp": "卡吕冬之子",
+        "HitType": "打击",
+        "Rarity": "A",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -5344,11 +5349,6 @@
                 }
             }
         },
-        "WeaponType": "4",
-        "ElementType": "201",
-        "Camp": "卡吕冬之子",
-        "HitType": "打击",
-        "Rarity": "A",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -5543,6 +5543,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "2",
+        "ElementType": "201",
+        "Camp": "卡吕冬之子",
+        "HitType": "打击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -5712,11 +5717,6 @@
                 }
             }
         },
-        "WeaponType": "2",
-        "ElementType": "201",
-        "Camp": "卡吕冬之子",
-        "HitType": "打击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -5911,6 +5911,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "3",
+        "ElementType": "201",
+        "Camp": "卡吕冬之子",
+        "HitType": "穿透",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -6080,11 +6085,6 @@
                 }
             }
         },
-        "WeaponType": "3",
-        "ElementType": "201",
-        "Camp": "卡吕冬之子",
-        "HitType": "穿透",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -6279,6 +6279,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "3",
+        "ElementType": "203",
+        "Camp": "白祇重工",
+        "HitType": "穿透",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -6448,11 +6453,6 @@
                 }
             }
         },
-        "WeaponType": "3",
-        "ElementType": "203",
-        "Camp": "白祇重工",
-        "HitType": "穿透",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -6647,6 +6647,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "1",
+        "ElementType": "202",
+        "Camp": "维多利亚家政",
+        "HitType": "斩击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -6816,11 +6821,6 @@
                 }
             }
         },
-        "WeaponType": "1",
-        "ElementType": "202",
-        "Camp": "维多利亚家政",
-        "HitType": "斩击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -7015,6 +7015,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "1",
+        "ElementType": "203",
+        "Camp": "对空洞特别行动部第六课",
+        "HitType": "穿透",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -7184,11 +7189,6 @@
                 }
             }
         },
-        "WeaponType": "1",
-        "ElementType": "203",
-        "Camp": "对空洞特别行动部第六课",
-        "HitType": "穿透",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -7383,6 +7383,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "4",
+        "ElementType": "203",
+        "Camp": "维多利亚家政",
+        "HitType": "打击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -7552,11 +7557,6 @@
                 }
             }
         },
-        "WeaponType": "4",
-        "ElementType": "203",
-        "Camp": "维多利亚家政",
-        "HitType": "打击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -7751,6 +7751,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "3",
+        "ElementType": "203",
+        "Camp": "对空洞特别行动部第六课",
+        "HitType": "斩击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -7920,11 +7925,6 @@
                 }
             }
         },
-        "WeaponType": "3",
-        "ElementType": "203",
-        "Camp": "对空洞特别行动部第六课",
-        "HitType": "斩击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -8119,6 +8119,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "1",
+        "ElementType": "205",
+        "Camp": "新艾利都治安局",
+        "HitType": "穿透",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -8288,11 +8293,6 @@
                 }
             }
         },
-        "WeaponType": "1",
-        "ElementType": "205",
-        "Camp": "新艾利都治安局",
-        "HitType": "穿透",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -8487,6 +8487,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "2",
+        "ElementType": "203",
+        "Camp": "新艾利都治安局",
+        "HitType": "打击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -8656,11 +8661,6 @@
                 }
             }
         },
-        "WeaponType": "2",
-        "ElementType": "203",
-        "Camp": "新艾利都治安局",
-        "HitType": "打击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -8855,6 +8855,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "3",
+        "ElementType": "200",
+        "Camp": "新艾利都治安局",
+        "HitType": "斩击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -9024,11 +9029,6 @@
                 }
             }
         },
-        "WeaponType": "3",
-        "ElementType": "200",
-        "Camp": "新艾利都治安局",
-        "HitType": "斩击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -9223,6 +9223,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "5",
+        "ElementType": "203",
+        "Camp": "新艾利都治安局",
+        "HitType": "斩击",
+        "Rarity": "A",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -9392,11 +9397,6 @@
                 }
             }
         },
-        "WeaponType": "5",
-        "ElementType": "203",
-        "Camp": "新艾利都治安局",
-        "HitType": "斩击",
-        "Rarity": "A",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -9591,6 +9591,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "3",
+        "ElementType": "200",
+        "Camp": "卡吕冬之子",
+        "HitType": "斩击",
+        "Rarity": "A",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -9760,11 +9765,6 @@
                 }
             }
         },
-        "WeaponType": "3",
-        "ElementType": "200",
-        "Camp": "卡吕冬之子",
-        "HitType": "斩击",
-        "Rarity": "A",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -9959,6 +9959,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "1",
+        "ElementType": "202",
+        "Camp": "反舌鸟",
+        "HitType": "斩击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -10128,11 +10133,6 @@
                 }
             }
         },
-        "WeaponType": "1",
-        "ElementType": "202",
-        "Camp": "反舌鸟",
-        "HitType": "斩击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -10327,6 +10327,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "1",
+        "ElementType": "201",
+        "Camp": "新艾利都防卫军",
+        "HitType": "穿透",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -10496,11 +10501,6 @@
                 }
             }
         },
-        "WeaponType": "1",
-        "ElementType": "201",
-        "Camp": "新艾利都防卫军",
-        "HitType": "穿透",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -10695,6 +10695,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "4",
+        "ElementType": "205",
+        "Camp": "天琴座",
+        "HitType": "打击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -10864,11 +10869,6 @@
                 }
             }
         },
-        "WeaponType": "4",
-        "ElementType": "205",
-        "Camp": "天琴座",
-        "HitType": "打击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -11063,6 +11063,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "1",
+        "ElementType": "201",
+        "Camp": "天琴座",
+        "HitType": "斩击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -11232,11 +11237,6 @@
                 }
             }
         },
-        "WeaponType": "1",
-        "ElementType": "201",
-        "Camp": "天琴座",
-        "HitType": "斩击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -11431,6 +11431,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "3",
+        "ElementType": "205",
+        "Camp": "反舌鸟",
+        "HitType": "斩击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -11600,11 +11605,6 @@
                 }
             }
         },
-        "WeaponType": "3",
-        "ElementType": "205",
-        "Camp": "反舌鸟",
-        "HitType": "斩击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -11799,6 +11799,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "5",
+        "ElementType": "202",
+        "Camp": "坎卜斯黑枝",
+        "HitType": "斩击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -11968,11 +11973,6 @@
                 }
             }
         },
-        "WeaponType": "5",
-        "ElementType": "202",
-        "Camp": "坎卜斯黑枝",
-        "HitType": "斩击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -12167,6 +12167,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "2",
+        "ElementType": "200",
+        "Camp": "卡吕冬之子",
+        "HitType": "斩击",
+        "Rarity": "A",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -12336,11 +12341,6 @@
                 }
             }
         },
-        "WeaponType": "2",
-        "ElementType": "200",
-        "Camp": "卡吕冬之子",
-        "HitType": "斩击",
-        "Rarity": "A",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -12535,6 +12535,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "2",
+        "ElementType": "203",
+        "Camp": "新艾利都防卫军",
+        "HitType": "穿透",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -12704,11 +12709,6 @@
                 }
             }
         },
-        "WeaponType": "2",
-        "ElementType": "203",
-        "Camp": "新艾利都防卫军",
-        "HitType": "穿透",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -12903,6 +12903,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 0,
+        "WeaponType": "6",
+        "ElementType": "205",
+        "Camp": "云岿山",
+        "HitType": "打击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -13072,11 +13077,6 @@
                 }
             }
         },
-        "WeaponType": "6",
-        "ElementType": "205",
-        "Camp": "云岿山",
-        "HitType": "打击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -13271,6 +13271,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "1",
+        "ElementType": "203",
+        "Camp": "新艾利都防卫军",
+        "HitType": "斩击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -13440,11 +13445,6 @@
                 }
             }
         },
-        "WeaponType": "1",
-        "ElementType": "203",
-        "Camp": "新艾利都防卫军",
-        "HitType": "斩击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -13639,6 +13639,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "2",
+        "ElementType": "201",
+        "Camp": "云岿山",
+        "HitType": "打击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -13808,11 +13813,6 @@
                 }
             }
         },
-        "WeaponType": "2",
-        "ElementType": "201",
-        "Camp": "云岿山",
-        "HitType": "打击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -14007,6 +14007,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "3",
+        "ElementType": "200",
+        "Camp": "怪啖屋",
+        "HitType": "斩击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -14176,11 +14181,6 @@
                 }
             }
         },
-        "WeaponType": "3",
-        "ElementType": "200",
-        "Camp": "怪啖屋",
-        "HitType": "斩击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -14375,6 +14375,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "4",
+        "ElementType": "200",
+        "Camp": "怪啖屋",
+        "HitType": "打击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -14544,11 +14549,6 @@
                 }
             }
         },
-        "WeaponType": "4",
-        "ElementType": "200",
-        "Camp": "怪啖屋",
-        "HitType": "打击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -14743,6 +14743,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "5",
+        "ElementType": "200",
+        "Camp": "云岿山",
+        "HitType": "打击",
+        "Rarity": "A",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -14912,11 +14917,6 @@
                 }
             }
         },
-        "WeaponType": "5",
-        "ElementType": "200",
-        "Camp": "云岿山",
-        "HitType": "打击",
-        "Rarity": "A",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -15111,6 +15111,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "1",
+        "ElementType": "200",
+        "Camp": "云岿山",
+        "HitType": "斩击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -15280,11 +15285,6 @@
                 }
             }
         },
-        "WeaponType": "1",
-        "ElementType": "200",
-        "Camp": "云岿山",
-        "HitType": "斩击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -15479,6 +15479,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 0,
+        "WeaponType": "6",
+        "ElementType": "201",
+        "Camp": "怪啖屋",
+        "HitType": "斩击",
+        "Rarity": "A",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -15648,11 +15653,6 @@
                 }
             }
         },
-        "WeaponType": "6",
-        "ElementType": "201",
-        "Camp": "怪啖屋",
-        "HitType": "斩击",
-        "Rarity": "A",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -15847,6 +15847,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "4",
+        "ElementType": "205",
+        "Camp": "怪啖屋",
+        "HitType": "打击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -16016,11 +16021,6 @@
                 }
             }
         },
-        "WeaponType": "4",
-        "ElementType": "205",
-        "Camp": "怪啖屋",
-        "HitType": "打击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -16215,6 +16215,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "1",
+        "ElementType": "203",
+        "Camp": "新艾利都防卫军",
+        "HitType": "斩击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -16384,11 +16389,6 @@
                 }
             }
         },
-        "WeaponType": "1",
-        "ElementType": "203",
-        "Camp": "新艾利都防卫军",
-        "HitType": "斩击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -16583,6 +16583,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 0,
+        "WeaponType": "6",
+        "ElementType": "201",
+        "Camp": "坎卜斯黑枝",
+        "HitType": "打击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -16752,11 +16757,6 @@
                 }
             }
         },
-        "WeaponType": "6",
-        "ElementType": "201",
-        "Camp": "坎卜斯黑枝",
-        "HitType": "打击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -16951,6 +16951,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "2",
+        "ElementType": "200",
+        "Camp": "坎卜斯黑枝",
+        "HitType": "斩击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -17120,11 +17125,6 @@
                 }
             }
         },
-        "WeaponType": "2",
-        "ElementType": "200",
-        "Camp": "坎卜斯黑枝",
-        "HitType": "斩击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -17319,6 +17319,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 100,
+        "WeaponType": "4",
+        "ElementType": "200",
+        "Camp": "妄想天使",
+        "HitType": "打击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -17488,11 +17493,6 @@
                 }
             }
         },
-        "WeaponType": "4",
-        "ElementType": "200",
-        "Camp": "妄想天使",
-        "HitType": "打击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -17687,6 +17687,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "3",
+        "ElementType": "205",
+        "Camp": "妄想天使",
+        "HitType": "打击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -17856,11 +17861,6 @@
                 }
             }
         },
-        "WeaponType": "3",
-        "ElementType": "205",
-        "Camp": "妄想天使",
-        "HitType": "打击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -18055,6 +18055,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "2",
+        "ElementType": "205",
+        "Camp": "妄想天使",
+        "HitType": "打击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -18224,11 +18229,6 @@
                 }
             }
         },
-        "WeaponType": "2",
-        "ElementType": "205",
-        "Camp": "妄想天使",
-        "HitType": "打击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -18423,6 +18423,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "1",
+        "ElementType": "203",
+        "Camp": "新艾利都治安局",
+        "HitType": "斩击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -18592,11 +18597,6 @@
                 }
             }
         },
-        "WeaponType": "1",
-        "ElementType": "203",
-        "Camp": "新艾利都治安局",
-        "HitType": "斩击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -18791,6 +18791,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 0,
+        "WeaponType": "6",
+        "ElementType": "200",
+        "Camp": "狡兔屋",
+        "HitType": "斩击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -18960,11 +18965,6 @@
                 }
             }
         },
-        "WeaponType": "6",
-        "ElementType": "200",
-        "Camp": "狡兔屋",
-        "HitType": "斩击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -19159,6 +19159,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "3",
+        "ElementType": "202",
+        "Camp": "坎卜斯黑枝",
+        "HitType": "斩击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -19328,11 +19333,6 @@
                 }
             }
         },
-        "WeaponType": "3",
-        "ElementType": "202",
-        "Camp": "坎卜斯黑枝",
-        "HitType": "斩击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -19527,6 +19527,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 100,
+        "WeaponType": "1",
+        "ElementType": "205",
+        "Camp": "法厄同",
+        "HitType": "斩击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -19696,11 +19701,6 @@
                 }
             }
         },
-        "WeaponType": "1",
-        "ElementType": "205",
-        "Camp": "法厄同",
-        "HitType": "斩击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -19895,6 +19895,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "3",
+        "ElementType": "204",
+        "Camp": "罗斯凯利法",
+        "HitType": "斩击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -20064,11 +20069,6 @@
                 }
             }
         },
-        "WeaponType": "3",
-        "ElementType": "204",
-        "Camp": "罗斯凯利法",
-        "HitType": "斩击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -20263,6 +20263,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "2",
+        "ElementType": "201",
+        "Camp": "罗斯凯利法",
+        "HitType": "打击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -20432,11 +20437,6 @@
                 }
             }
         },
-        "WeaponType": "2",
-        "ElementType": "201",
-        "Camp": "罗斯凯利法",
-        "HitType": "打击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -20631,6 +20631,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "3",
+        "ElementType": "300",
+        "Camp": "达识结社",
+        "HitType": "斩击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -20800,11 +20805,6 @@
                 }
             }
         },
-        "WeaponType": "3",
-        "ElementType": "300",
-        "Camp": "达识结社",
-        "HitType": "斩击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -20999,6 +20999,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "1",
+        "ElementType": "202",
+        "Camp": "罗斯凯利法",
+        "HitType": "穿透",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -21168,11 +21173,6 @@
                 }
             }
         },
-        "WeaponType": "1",
-        "ElementType": "202",
-        "Camp": "罗斯凯利法",
-        "HitType": "穿透",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -21343,6 +21343,302 @@
             }
         }
     },
+    "1601": {
+        "sprite_id": "1601",
+        "name": "挽昼",
+        "full_name": "挽昼",
+        "en_name": "Sunbringer",
+        "weapon_type": "7",
+        "element_type": "201",
+        "camp": "罗斯凯利法",
+        "hit_type": "斩击",
+        "rarity": "S",
+        "Attack": 101,
+        "AttackGrowth": 58479,
+        "BreakStun": 93,
+        "Defence": 35,
+        "DefenceGrowth": 48155,
+        "HpMax": 461,
+        "HpGrowth": 625913,
+        "Crit": 500,
+        "CritDamage": 5000,
+        "ElementAbnormalPower": 78,
+        "ElementMystery": 77,
+        "PenDelta": 0,
+        "PenRate": 0,
+        "SpRecover": 0,
+        "WeaponType": "7",
+        "ElementType": "201",
+        "Camp": "罗斯凯利法",
+        "HitType": "斩击",
+        "Rarity": "S",
+        "level": {
+            "1": {
+                "hp_max": 0,
+                "attack": 0,
+                "defence": 0,
+                "level_max": 10,
+                "level_min": 0,
+                "materials": {
+                    "10": 24000,
+                    "100217": 4
+                }
+            },
+            "2": {
+                "hp_max": 317,
+                "attack": 36,
+                "defence": 24,
+                "level_max": 20,
+                "level_min": 10,
+                "materials": {
+                    "10": 56000,
+                    "100227": 12
+                }
+            },
+            "3": {
+                "hp_max": 633,
+                "attack": 72,
+                "defence": 49,
+                "level_max": 30,
+                "level_min": 20,
+                "materials": {
+                    "10": 120000,
+                    "100227": 20
+                }
+            },
+            "4": {
+                "hp_max": 950,
+                "attack": 108,
+                "defence": 73,
+                "level_max": 40,
+                "level_min": 30,
+                "materials": {
+                    "10": 200000,
+                    "100237": 10
+                }
+            },
+            "5": {
+                "hp_max": 1266,
+                "attack": 144,
+                "defence": 97,
+                "level_max": 50,
+                "level_min": 40,
+                "materials": {
+                    "10": 400000,
+                    "100237": 20
+                }
+            },
+            "6": {
+                "hp_max": 1583,
+                "attack": 180,
+                "defence": 122,
+                "level_max": 60,
+                "level_min": 50,
+                "materials": {}
+            }
+        },
+        "extra_level": {
+            "1": {
+                "max_level": 15,
+                "extra": {
+                    "20101": {
+                        "prop": 20101,
+                        "name": "暴击率",
+                        "format": "{0:0.#%}",
+                        "value": 480
+                    }
+                }
+            },
+            "2": {
+                "max_level": 25,
+                "extra": {
+                    "20101": {
+                        "prop": 20101,
+                        "name": "暴击率",
+                        "format": "{0:0.#%}",
+                        "value": 960
+                    }
+                }
+            },
+            "3": {
+                "max_level": 35,
+                "extra": {
+                    "20101": {
+                        "prop": 20101,
+                        "name": "暴击率",
+                        "format": "{0:0.#%}",
+                        "value": 1440
+                    }
+                }
+            },
+            "4": {
+                "max_level": 45,
+                "extra": {
+                    "20101": {
+                        "prop": 20101,
+                        "name": "暴击率",
+                        "format": "{0:0.#%}",
+                        "value": 1920
+                    }
+                }
+            },
+            "5": {
+                "max_level": 55,
+                "extra": {
+                    "20101": {
+                        "prop": 20101,
+                        "name": "暴击率",
+                        "format": "{0:0.#%}",
+                        "value": 2400
+                    }
+                }
+            },
+            "6": {
+                "max_level": 60,
+                "extra": {
+                    "20101": {
+                        "prop": 20101,
+                        "name": "暴击率",
+                        "format": "{0:0.#%}",
+                        "value": 2880
+                    }
+                }
+            }
+        },
+        "Level": {
+            "1": {
+                "hp_max": 0,
+                "attack": 0,
+                "defence": 0,
+                "level_max": 10,
+                "level_min": 0,
+                "materials": {
+                    "10": 24000,
+                    "100217": 4
+                }
+            },
+            "2": {
+                "hp_max": 317,
+                "attack": 36,
+                "defence": 24,
+                "level_max": 20,
+                "level_min": 10,
+                "materials": {
+                    "10": 56000,
+                    "100227": 12
+                }
+            },
+            "3": {
+                "hp_max": 633,
+                "attack": 72,
+                "defence": 49,
+                "level_max": 30,
+                "level_min": 20,
+                "materials": {
+                    "10": 120000,
+                    "100227": 20
+                }
+            },
+            "4": {
+                "hp_max": 950,
+                "attack": 108,
+                "defence": 73,
+                "level_max": 40,
+                "level_min": 30,
+                "materials": {
+                    "10": 200000,
+                    "100237": 10
+                }
+            },
+            "5": {
+                "hp_max": 1266,
+                "attack": 144,
+                "defence": 97,
+                "level_max": 50,
+                "level_min": 40,
+                "materials": {
+                    "10": 400000,
+                    "100237": 20
+                }
+            },
+            "6": {
+                "hp_max": 1583,
+                "attack": 180,
+                "defence": 122,
+                "level_max": 60,
+                "level_min": 50,
+                "materials": {}
+            }
+        },
+        "ExtraLevel": {
+            "1": {
+                "max_level": 15,
+                "extra": {
+                    "20101": {
+                        "prop": 20101,
+                        "name": "暴击率",
+                        "format": "{0:0.#%}",
+                        "value": 480
+                    }
+                }
+            },
+            "2": {
+                "max_level": 25,
+                "extra": {
+                    "20101": {
+                        "prop": 20101,
+                        "name": "暴击率",
+                        "format": "{0:0.#%}",
+                        "value": 960
+                    }
+                }
+            },
+            "3": {
+                "max_level": 35,
+                "extra": {
+                    "20101": {
+                        "prop": 20101,
+                        "name": "暴击率",
+                        "format": "{0:0.#%}",
+                        "value": 1440
+                    }
+                }
+            },
+            "4": {
+                "max_level": 45,
+                "extra": {
+                    "20101": {
+                        "prop": 20101,
+                        "name": "暴击率",
+                        "format": "{0:0.#%}",
+                        "value": 1920
+                    }
+                }
+            },
+            "5": {
+                "max_level": 55,
+                "extra": {
+                    "20101": {
+                        "prop": 20101,
+                        "name": "暴击率",
+                        "format": "{0:0.#%}",
+                        "value": 2400
+                    }
+                }
+            },
+            "6": {
+                "max_level": 60,
+                "extra": {
+                    "20101": {
+                        "prop": 20101,
+                        "name": "暴击率",
+                        "format": "{0:0.#%}",
+                        "value": 2880
+                    }
+                }
+            }
+        }
+    },
     "1611": {
         "sprite_id": "1611",
         "name": "克拉蕾",
@@ -21367,6 +21663,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 0,
+        "WeaponType": "7",
+        "ElementType": "203",
+        "Camp": "罗斯凯利法",
+        "HitType": "斩击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -21500,11 +21801,6 @@
                 }
             }
         },
-        "WeaponType": "7",
-        "ElementType": "203",
-        "Camp": "罗斯凯利法",
-        "HitType": "斩击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -21663,6 +21959,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "2",
+        "ElementType": "204",
+        "Camp": "罗斯凯利法",
+        "HitType": "打击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -21832,11 +22133,6 @@
                 }
             }
         },
-        "WeaponType": "2",
-        "ElementType": "204",
-        "Camp": "罗斯凯利法",
-        "HitType": "打击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -22031,6 +22327,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "1",
+        "ElementType": "204",
+        "Camp": "新艾利都治安局",
+        "HitType": "斩击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -22200,11 +22501,6 @@
                 }
             }
         },
-        "WeaponType": "1",
-        "ElementType": "204",
-        "Camp": "新艾利都治安局",
-        "HitType": "斩击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -22399,6 +22695,11 @@
         "PenDelta": 0,
         "PenRate": 0,
         "SpRecover": 120,
+        "WeaponType": "3",
+        "ElementType": "201",
+        "Camp": "坎卜斯黑枝",
+        "HitType": "斩击",
+        "Rarity": "S",
         "level": {
             "1": {
                 "hp_max": 0,
@@ -22568,11 +22869,6 @@
                 }
             }
         },
-        "WeaponType": "3",
-        "ElementType": "201",
-        "Camp": "坎卜斯黑枝",
-        "HitType": "斩击",
-        "Rarity": "S",
         "Level": {
             "1": {
                 "hp_max": 0,
@@ -22732,6 +23028,1110 @@
                         "name": "异常掌控",
                         "format": "{0:0.#}",
                         "value": 36
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 75
+                    }
+                }
+            }
+        }
+    },
+    "1651": {
+        "sprite_id": "1651",
+        "name": "卡芙卡",
+        "full_name": "卡芙卡",
+        "en_name": "Kafka",
+        "weapon_type": "3",
+        "element_type": "203",
+        "camp": "未明界域",
+        "hit_type": "斩击",
+        "rarity": "S",
+        "Attack": 126,
+        "AttackGrowth": 75860,
+        "BreakStun": 86,
+        "Defence": 49,
+        "DefenceGrowth": 66882,
+        "HpMax": 626,
+        "HpGrowth": 849779,
+        "Crit": 500,
+        "CritDamage": 5000,
+        "ElementAbnormalPower": 112,
+        "ElementMystery": 114,
+        "PenDelta": 0,
+        "PenRate": 0,
+        "SpRecover": 120,
+        "WeaponType": "3",
+        "ElementType": "203",
+        "Camp": "未明界域",
+        "HitType": "斩击",
+        "Rarity": "S",
+        "level": {
+            "1": {
+                "hp_max": 0,
+                "attack": 0,
+                "defence": 0,
+                "level_max": 10,
+                "level_min": 0,
+                "materials": {
+                    "10": 24000,
+                    "100213": 4
+                }
+            },
+            "2": {
+                "hp_max": 430,
+                "attack": 45,
+                "defence": 34,
+                "level_max": 20,
+                "level_min": 10,
+                "materials": {
+                    "10": 56000,
+                    "100223": 12
+                }
+            },
+            "3": {
+                "hp_max": 859,
+                "attack": 90,
+                "defence": 68,
+                "level_max": 30,
+                "level_min": 20,
+                "materials": {
+                    "10": 120000,
+                    "100223": 20
+                }
+            },
+            "4": {
+                "hp_max": 1289,
+                "attack": 134,
+                "defence": 101,
+                "level_max": 40,
+                "level_min": 30,
+                "materials": {
+                    "10": 200000,
+                    "100233": 10
+                }
+            },
+            "5": {
+                "hp_max": 1719,
+                "attack": 179,
+                "defence": 135,
+                "level_max": 50,
+                "level_min": 40,
+                "materials": {
+                    "10": 400000,
+                    "100233": 20
+                }
+            },
+            "6": {
+                "hp_max": 2149,
+                "attack": 224,
+                "defence": 169,
+                "level_max": 60,
+                "level_min": 50,
+                "materials": {}
+            }
+        },
+        "extra_level": {
+            "1": {
+                "max_level": 15,
+                "extra": {
+                    "31201": {
+                        "prop": 31201,
+                        "name": "异常精通",
+                        "format": "{0:0}",
+                        "value": 18
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 0
+                    }
+                }
+            },
+            "2": {
+                "max_level": 25,
+                "extra": {
+                    "31201": {
+                        "prop": 31201,
+                        "name": "异常精通",
+                        "format": "{0:0}",
+                        "value": 18
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 25
+                    }
+                }
+            },
+            "3": {
+                "max_level": 35,
+                "extra": {
+                    "31201": {
+                        "prop": 31201,
+                        "name": "异常精通",
+                        "format": "{0:0}",
+                        "value": 36
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 25
+                    }
+                }
+            },
+            "4": {
+                "max_level": 45,
+                "extra": {
+                    "31201": {
+                        "prop": 31201,
+                        "name": "异常精通",
+                        "format": "{0:0}",
+                        "value": 36
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 50
+                    }
+                }
+            },
+            "5": {
+                "max_level": 55,
+                "extra": {
+                    "31201": {
+                        "prop": 31201,
+                        "name": "异常精通",
+                        "format": "{0:0}",
+                        "value": 54
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 50
+                    }
+                }
+            },
+            "6": {
+                "max_level": 60,
+                "extra": {
+                    "31201": {
+                        "prop": 31201,
+                        "name": "异常精通",
+                        "format": "{0:0}",
+                        "value": 54
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 75
+                    }
+                }
+            }
+        },
+        "Level": {
+            "1": {
+                "hp_max": 0,
+                "attack": 0,
+                "defence": 0,
+                "level_max": 10,
+                "level_min": 0,
+                "materials": {
+                    "10": 24000,
+                    "100213": 4
+                }
+            },
+            "2": {
+                "hp_max": 430,
+                "attack": 45,
+                "defence": 34,
+                "level_max": 20,
+                "level_min": 10,
+                "materials": {
+                    "10": 56000,
+                    "100223": 12
+                }
+            },
+            "3": {
+                "hp_max": 859,
+                "attack": 90,
+                "defence": 68,
+                "level_max": 30,
+                "level_min": 20,
+                "materials": {
+                    "10": 120000,
+                    "100223": 20
+                }
+            },
+            "4": {
+                "hp_max": 1289,
+                "attack": 134,
+                "defence": 101,
+                "level_max": 40,
+                "level_min": 30,
+                "materials": {
+                    "10": 200000,
+                    "100233": 10
+                }
+            },
+            "5": {
+                "hp_max": 1719,
+                "attack": 179,
+                "defence": 135,
+                "level_max": 50,
+                "level_min": 40,
+                "materials": {
+                    "10": 400000,
+                    "100233": 20
+                }
+            },
+            "6": {
+                "hp_max": 2149,
+                "attack": 224,
+                "defence": 169,
+                "level_max": 60,
+                "level_min": 50,
+                "materials": {}
+            }
+        },
+        "ExtraLevel": {
+            "1": {
+                "max_level": 15,
+                "extra": {
+                    "31201": {
+                        "prop": 31201,
+                        "name": "异常精通",
+                        "format": "{0:0}",
+                        "value": 18
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 0
+                    }
+                }
+            },
+            "2": {
+                "max_level": 25,
+                "extra": {
+                    "31201": {
+                        "prop": 31201,
+                        "name": "异常精通",
+                        "format": "{0:0}",
+                        "value": 18
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 25
+                    }
+                }
+            },
+            "3": {
+                "max_level": 35,
+                "extra": {
+                    "31201": {
+                        "prop": 31201,
+                        "name": "异常精通",
+                        "format": "{0:0}",
+                        "value": 36
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 25
+                    }
+                }
+            },
+            "4": {
+                "max_level": 45,
+                "extra": {
+                    "31201": {
+                        "prop": 31201,
+                        "name": "异常精通",
+                        "format": "{0:0}",
+                        "value": 36
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 50
+                    }
+                }
+            },
+            "5": {
+                "max_level": 55,
+                "extra": {
+                    "31201": {
+                        "prop": 31201,
+                        "name": "异常精通",
+                        "format": "{0:0}",
+                        "value": 54
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 50
+                    }
+                }
+            },
+            "6": {
+                "max_level": 60,
+                "extra": {
+                    "31201": {
+                        "prop": 31201,
+                        "name": "异常精通",
+                        "format": "{0:0}",
+                        "value": 54
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 75
+                    }
+                }
+            }
+        }
+    },
+    "1661": {
+        "sprite_id": "1661",
+        "name": "知更鸟",
+        "full_name": "知更鸟",
+        "en_name": "Robin",
+        "weapon_type": "5",
+        "element_type": "205",
+        "camp": "未明界域",
+        "hit_type": "打击",
+        "rarity": "S",
+        "Attack": 108,
+        "AttackGrowth": 63517,
+        "BreakStun": 90,
+        "Defence": 57,
+        "DefenceGrowth": 76993,
+        "HpMax": 704,
+        "HpGrowth": 955238,
+        "Crit": 500,
+        "CritDamage": 5000,
+        "ElementAbnormalPower": 96,
+        "ElementMystery": 95,
+        "PenDelta": 0,
+        "PenRate": 0,
+        "SpRecover": 120,
+        "WeaponType": "5",
+        "ElementType": "205",
+        "Camp": "未明界域",
+        "HitType": "打击",
+        "Rarity": "S",
+        "level": {
+            "1": {
+                "hp_max": 0,
+                "attack": 0,
+                "defence": 0,
+                "level_max": 10,
+                "level_min": 0,
+                "materials": {
+                    "10": 24000,
+                    "100215": 4
+                }
+            },
+            "2": {
+                "hp_max": 483,
+                "attack": 39,
+                "defence": 39,
+                "level_max": 20,
+                "level_min": 10,
+                "materials": {
+                    "10": 56000,
+                    "100225": 12
+                }
+            },
+            "3": {
+                "hp_max": 966,
+                "attack": 77,
+                "defence": 78,
+                "level_max": 30,
+                "level_min": 20,
+                "materials": {
+                    "10": 120000,
+                    "100225": 20
+                }
+            },
+            "4": {
+                "hp_max": 1449,
+                "attack": 116,
+                "defence": 117,
+                "level_max": 40,
+                "level_min": 30,
+                "materials": {
+                    "10": 200000,
+                    "100235": 10
+                }
+            },
+            "5": {
+                "hp_max": 1932,
+                "attack": 154,
+                "defence": 156,
+                "level_max": 50,
+                "level_min": 40,
+                "materials": {
+                    "10": 400000,
+                    "100235": 20
+                }
+            },
+            "6": {
+                "hp_max": 2415,
+                "attack": 193,
+                "defence": 195,
+                "level_max": 60,
+                "level_min": 50,
+                "materials": {}
+            }
+        },
+        "extra_level": {
+            "1": {
+                "max_level": 15,
+                "extra": {
+                    "11102": {
+                        "prop": 11102,
+                        "name": "生命值",
+                        "format": "{0:0.#%}",
+                        "value": 600
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 0
+                    }
+                }
+            },
+            "2": {
+                "max_level": 25,
+                "extra": {
+                    "11102": {
+                        "prop": 11102,
+                        "name": "生命值",
+                        "format": "{0:0.#%}",
+                        "value": 600
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 25
+                    }
+                }
+            },
+            "3": {
+                "max_level": 35,
+                "extra": {
+                    "11102": {
+                        "prop": 11102,
+                        "name": "生命值",
+                        "format": "{0:0.#%}",
+                        "value": 1200
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 25
+                    }
+                }
+            },
+            "4": {
+                "max_level": 45,
+                "extra": {
+                    "11102": {
+                        "prop": 11102,
+                        "name": "生命值",
+                        "format": "{0:0.#%}",
+                        "value": 1200
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 50
+                    }
+                }
+            },
+            "5": {
+                "max_level": 55,
+                "extra": {
+                    "11102": {
+                        "prop": 11102,
+                        "name": "生命值",
+                        "format": "{0:0.#%}",
+                        "value": 1800
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 50
+                    }
+                }
+            },
+            "6": {
+                "max_level": 60,
+                "extra": {
+                    "11102": {
+                        "prop": 11102,
+                        "name": "生命值",
+                        "format": "{0:0.#%}",
+                        "value": 1800
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 75
+                    }
+                }
+            }
+        },
+        "Level": {
+            "1": {
+                "hp_max": 0,
+                "attack": 0,
+                "defence": 0,
+                "level_max": 10,
+                "level_min": 0,
+                "materials": {
+                    "10": 24000,
+                    "100215": 4
+                }
+            },
+            "2": {
+                "hp_max": 483,
+                "attack": 39,
+                "defence": 39,
+                "level_max": 20,
+                "level_min": 10,
+                "materials": {
+                    "10": 56000,
+                    "100225": 12
+                }
+            },
+            "3": {
+                "hp_max": 966,
+                "attack": 77,
+                "defence": 78,
+                "level_max": 30,
+                "level_min": 20,
+                "materials": {
+                    "10": 120000,
+                    "100225": 20
+                }
+            },
+            "4": {
+                "hp_max": 1449,
+                "attack": 116,
+                "defence": 117,
+                "level_max": 40,
+                "level_min": 30,
+                "materials": {
+                    "10": 200000,
+                    "100235": 10
+                }
+            },
+            "5": {
+                "hp_max": 1932,
+                "attack": 154,
+                "defence": 156,
+                "level_max": 50,
+                "level_min": 40,
+                "materials": {
+                    "10": 400000,
+                    "100235": 20
+                }
+            },
+            "6": {
+                "hp_max": 2415,
+                "attack": 193,
+                "defence": 195,
+                "level_max": 60,
+                "level_min": 50,
+                "materials": {}
+            }
+        },
+        "ExtraLevel": {
+            "1": {
+                "max_level": 15,
+                "extra": {
+                    "11102": {
+                        "prop": 11102,
+                        "name": "生命值",
+                        "format": "{0:0.#%}",
+                        "value": 600
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 0
+                    }
+                }
+            },
+            "2": {
+                "max_level": 25,
+                "extra": {
+                    "11102": {
+                        "prop": 11102,
+                        "name": "生命值",
+                        "format": "{0:0.#%}",
+                        "value": 600
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 25
+                    }
+                }
+            },
+            "3": {
+                "max_level": 35,
+                "extra": {
+                    "11102": {
+                        "prop": 11102,
+                        "name": "生命值",
+                        "format": "{0:0.#%}",
+                        "value": 1200
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 25
+                    }
+                }
+            },
+            "4": {
+                "max_level": 45,
+                "extra": {
+                    "11102": {
+                        "prop": 11102,
+                        "name": "生命值",
+                        "format": "{0:0.#%}",
+                        "value": 1200
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 50
+                    }
+                }
+            },
+            "5": {
+                "max_level": 55,
+                "extra": {
+                    "11102": {
+                        "prop": 11102,
+                        "name": "生命值",
+                        "format": "{0:0.#%}",
+                        "value": 1800
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 50
+                    }
+                }
+            },
+            "6": {
+                "max_level": 60,
+                "extra": {
+                    "11102": {
+                        "prop": 11102,
+                        "name": "生命值",
+                        "format": "{0:0.#%}",
+                        "value": 1800
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 75
+                    }
+                }
+            }
+        }
+    },
+    "1671": {
+        "sprite_id": "1671",
+        "name": "塞西莉亚",
+        "full_name": "塞西莉亚",
+        "en_name": "Avatar_Female_Size03_Secilia_En",
+        "weapon_type": "4",
+        "element_type": "204",
+        "camp": "妄想天使",
+        "hit_type": "斩击",
+        "rarity": "S",
+        "Attack": 109,
+        "AttackGrowth": 64272,
+        "BreakStun": 83,
+        "Defence": 48,
+        "DefenceGrowth": 64845,
+        "HpMax": 692,
+        "HpGrowth": 939358,
+        "Crit": 500,
+        "CritDamage": 5000,
+        "ElementAbnormalPower": 93,
+        "ElementMystery": 92,
+        "PenDelta": 0,
+        "PenRate": 0,
+        "SpRecover": 120,
+        "WeaponType": "4",
+        "ElementType": "204",
+        "Camp": "妄想天使",
+        "HitType": "斩击",
+        "Rarity": "S",
+        "level": {
+            "1": {
+                "hp_max": 0,
+                "attack": 0,
+                "defence": 0,
+                "level_max": 10,
+                "level_min": 0,
+                "materials": {
+                    "10": 24000,
+                    "100214": 4
+                }
+            },
+            "2": {
+                "hp_max": 475,
+                "attack": 39,
+                "defence": 33,
+                "level_max": 20,
+                "level_min": 10,
+                "materials": {
+                    "10": 56000,
+                    "100224": 12
+                }
+            },
+            "3": {
+                "hp_max": 950,
+                "attack": 78,
+                "defence": 66,
+                "level_max": 30,
+                "level_min": 20,
+                "materials": {
+                    "10": 120000,
+                    "100224": 20
+                }
+            },
+            "4": {
+                "hp_max": 1425,
+                "attack": 117,
+                "defence": 98,
+                "level_max": 40,
+                "level_min": 30,
+                "materials": {
+                    "10": 200000,
+                    "100234": 10
+                }
+            },
+            "5": {
+                "hp_max": 1900,
+                "attack": 156,
+                "defence": 131,
+                "level_max": 50,
+                "level_min": 40,
+                "materials": {
+                    "10": 400000,
+                    "100234": 20
+                }
+            },
+            "6": {
+                "hp_max": 2375,
+                "attack": 195,
+                "defence": 164,
+                "level_max": 60,
+                "level_min": 50,
+                "materials": {}
+            }
+        },
+        "extra_level": {
+            "1": {
+                "max_level": 15,
+                "extra": {
+                    "20101": {
+                        "prop": 20101,
+                        "name": "暴击率",
+                        "format": "{0:0.#%}",
+                        "value": 480
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 0
+                    }
+                }
+            },
+            "2": {
+                "max_level": 25,
+                "extra": {
+                    "20101": {
+                        "prop": 20101,
+                        "name": "暴击率",
+                        "format": "{0:0.#%}",
+                        "value": 480
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 25
+                    }
+                }
+            },
+            "3": {
+                "max_level": 35,
+                "extra": {
+                    "20101": {
+                        "prop": 20101,
+                        "name": "暴击率",
+                        "format": "{0:0.#%}",
+                        "value": 960
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 25
+                    }
+                }
+            },
+            "4": {
+                "max_level": 45,
+                "extra": {
+                    "20101": {
+                        "prop": 20101,
+                        "name": "暴击率",
+                        "format": "{0:0.#%}",
+                        "value": 960
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 50
+                    }
+                }
+            },
+            "5": {
+                "max_level": 55,
+                "extra": {
+                    "20101": {
+                        "prop": 20101,
+                        "name": "暴击率",
+                        "format": "{0:0.#%}",
+                        "value": 1440
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 50
+                    }
+                }
+            },
+            "6": {
+                "max_level": 60,
+                "extra": {
+                    "20101": {
+                        "prop": 20101,
+                        "name": "暴击率",
+                        "format": "{0:0.#%}",
+                        "value": 1440
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 75
+                    }
+                }
+            }
+        },
+        "Level": {
+            "1": {
+                "hp_max": 0,
+                "attack": 0,
+                "defence": 0,
+                "level_max": 10,
+                "level_min": 0,
+                "materials": {
+                    "10": 24000,
+                    "100214": 4
+                }
+            },
+            "2": {
+                "hp_max": 475,
+                "attack": 39,
+                "defence": 33,
+                "level_max": 20,
+                "level_min": 10,
+                "materials": {
+                    "10": 56000,
+                    "100224": 12
+                }
+            },
+            "3": {
+                "hp_max": 950,
+                "attack": 78,
+                "defence": 66,
+                "level_max": 30,
+                "level_min": 20,
+                "materials": {
+                    "10": 120000,
+                    "100224": 20
+                }
+            },
+            "4": {
+                "hp_max": 1425,
+                "attack": 117,
+                "defence": 98,
+                "level_max": 40,
+                "level_min": 30,
+                "materials": {
+                    "10": 200000,
+                    "100234": 10
+                }
+            },
+            "5": {
+                "hp_max": 1900,
+                "attack": 156,
+                "defence": 131,
+                "level_max": 50,
+                "level_min": 40,
+                "materials": {
+                    "10": 400000,
+                    "100234": 20
+                }
+            },
+            "6": {
+                "hp_max": 2375,
+                "attack": 195,
+                "defence": 164,
+                "level_max": 60,
+                "level_min": 50,
+                "materials": {}
+            }
+        },
+        "ExtraLevel": {
+            "1": {
+                "max_level": 15,
+                "extra": {
+                    "20101": {
+                        "prop": 20101,
+                        "name": "暴击率",
+                        "format": "{0:0.#%}",
+                        "value": 480
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 0
+                    }
+                }
+            },
+            "2": {
+                "max_level": 25,
+                "extra": {
+                    "20101": {
+                        "prop": 20101,
+                        "name": "暴击率",
+                        "format": "{0:0.#%}",
+                        "value": 480
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 25
+                    }
+                }
+            },
+            "3": {
+                "max_level": 35,
+                "extra": {
+                    "20101": {
+                        "prop": 20101,
+                        "name": "暴击率",
+                        "format": "{0:0.#%}",
+                        "value": 960
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 25
+                    }
+                }
+            },
+            "4": {
+                "max_level": 45,
+                "extra": {
+                    "20101": {
+                        "prop": 20101,
+                        "name": "暴击率",
+                        "format": "{0:0.#%}",
+                        "value": 960
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 50
+                    }
+                }
+            },
+            "5": {
+                "max_level": 55,
+                "extra": {
+                    "20101": {
+                        "prop": 20101,
+                        "name": "暴击率",
+                        "format": "{0:0.#%}",
+                        "value": 1440
+                    },
+                    "12101": {
+                        "prop": 12101,
+                        "name": "基础攻击力",
+                        "format": "{0:0.#}",
+                        "value": 50
+                    }
+                }
+            },
+            "6": {
+                "max_level": 60,
+                "extra": {
+                    "20101": {
+                        "prop": 20101,
+                        "name": "暴击率",
+                        "format": "{0:0.#%}",
+                        "value": 1440
                     },
                     "12101": {
                         "prop": 12101,

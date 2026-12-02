@@ -1,4 +1,24 @@
 {
+    "赤翼夜曲": {
+      "normal_effect": {
+        "desc1": "SpRecoverAdd+2000",
+        "desc2": "CritDmg+3000"
+      },
+      "skill_effect": {
+        "desc1": "",
+        "desc2": "DmgBonus+800"
+      }
+    },
+    "星之碑": {
+      "normal_effect": {
+        "desc1": "DefenceAdd+1600",
+        "desc2": "Crit+1200"
+      },
+      "skill_effect": {
+        "desc1": "",
+        "desc2": "D+-2000"
+      }
+    },
     "谶羽之誓": {
       "normal_effect": {
         "desc1": "ElementMystery+30",

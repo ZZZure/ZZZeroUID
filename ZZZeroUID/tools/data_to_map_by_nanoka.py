@@ -43,8 +43,8 @@ FULL_NAME_OVERRIDE = {
 # 上线前的测试快照里，名字带 (Test1) 这类占位前缀，正式数据不会有。
 TEST_PREFIX_RE = re.compile(r"^\(Test[^)]*\)\s*")
 
-# map 文件名里的版本后缀，如 PartnerId2Data_3.4.json
-VERSION_SUFFIX_RE = re.compile(r"_(\d+\.\d+\.\d+)\.json$")
+# map 文件名里的版本后缀，如 PartnerId2Data_3.4.json / PartnerId2Data_3.3.3.json
+VERSION_SUFFIX_RE = re.compile(r"_(\d+\.\d+(?:\.\d+)?)\.json$")
 
 
 def clear_stale_cache() -> None:
